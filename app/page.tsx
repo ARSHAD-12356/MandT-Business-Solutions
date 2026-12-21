@@ -5,6 +5,7 @@ import CompanyOverviewButton from "@/components/company-overview-button";
 import BusinessVerticals from "@/components/business-verticals";
 import ScrollReveal from "@/components/scroll-reveal";
 import RetailBrands from "@/components/retail-brands";
+import FranchiseCTA from "@/components/franchise-cta";
 
 function ArrowRight() {
   return (
@@ -127,6 +128,7 @@ export default function Home() {
         </ScrollReveal>
         <BusinessVerticals />
         <RetailBrands />
+        <FranchiseCTA />
       </main>
     </>
   );
