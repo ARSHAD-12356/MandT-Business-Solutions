@@ -2,6 +2,8 @@ import Image from "next/image";
 import type { ReactNode } from "react";
 import SiteHeader from "@/components/site-header";
 import CompanyOverviewButton from "@/components/company-overview-button";
+import BusinessVerticals from "@/components/business-verticals";
+import ScrollReveal from "@/components/scroll-reveal";
 
 function ArrowRight() {
   return (
@@ -66,7 +68,8 @@ export default function Home() {
     <>
       <SiteHeader />
       <main className="overflow-hidden bg-white text-navy">
-        <section id="home" aria-label="M&T Business Solutions introduction" className="mx-auto w-full pt-[38px]">
+        <ScrollReveal className="w-full">
+          <section id="home" aria-label="M&T Business Solutions introduction" className="mx-auto w-full pt-[38px]">
           <div className="grid min-w-0 grid-cols-1 gap-8 pl-[clamp(1.5rem,7.1vw,8.5rem)] pr-[clamp(1.5rem,2.375vw,2.375rem)] lg:grid-cols-[0.78fr_1fr] lg:gap-[3.125vw]">
             <div className="min-w-0">
               <span className="inline-flex h-[39px] items-center gap-2.5 rounded-full border border-gold bg-[#fffdf7] px-3.5 text-[14px] font-bold tracking-[0.045em] text-navy shadow-[inset_0_0_0_1px_rgba(217,165,38,0.14)] motion-safe:animate-enter-up motion-reduce:animate-none [animation-delay:100ms]">
@@ -119,11 +122,9 @@ export default function Home() {
             </div>
           </div>
 
-          <div id="business-verticals" className="mt-[51px] pb-8 text-center 2xl:mt-[48px] motion-safe:animate-enter-up motion-reduce:animate-none [animation-delay:680ms]">
-            <h2 className="text-[15px] font-extrabold leading-5 tracking-[0.24em] text-navy">OUR BUSINESS VERTICALS</h2>
-            <span aria-hidden="true" className="mx-auto mt-[10px] block h-[3px] w-16 rounded-full bg-gold" />
-          </div>
-        </section>
+          </section>
+        </ScrollReveal>
+        <BusinessVerticals />
       </main>
     </>
   );
