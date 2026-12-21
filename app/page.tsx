@@ -4,6 +4,7 @@ import SiteHeader from "@/components/site-header";
 import CompanyOverviewButton from "@/components/company-overview-button";
 import BusinessVerticals from "@/components/business-verticals";
 import ScrollReveal from "@/components/scroll-reveal";
+import RetailBrands from "@/components/retail-brands";
 
 function ArrowRight() {
   return (
@@ -125,6 +126,7 @@ export default function Home() {
           </section>
         </ScrollReveal>
         <BusinessVerticals />
+        <RetailBrands />
       </main>
     </>
   );

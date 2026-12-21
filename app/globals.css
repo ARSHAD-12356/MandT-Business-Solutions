@@ -256,6 +256,22 @@ html[data-scroll-reveal-ready="true"] .scroll-reveal--3d:not([data-revealed="tru
     box-shadow 360ms cubic-bezier(0.2, 0.8, 0.2, 1);
 }
 
+.retail-brand-card {
+  transform-style: preserve-3d;
+  transition:
+    transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    border-color 300ms ease;
+}
+
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .retail-brand-card:hover {
+    transform: perspective(1300px) translate3d(0, -7px, 0) rotateX(0.45deg) rotateY(0.35deg);
+    border-color: #d9a526;
+    box-shadow: 0 22px 40px rgba(64, 49, 20, 0.15);
+  }
+}
+
 @media (hover: hover) and (prefers-reduced-motion: no-preference) {
   .vertical-card:hover {
     transform: translate3d(0, -7px, 0) rotateX(0.65deg) rotateY(0.4deg);
@@ -269,6 +285,11 @@ html[data-scroll-reveal-ready="true"] .scroll-reveal--3d:not([data-revealed="tru
     opacity: 1 !important;
     transform: none !important;
     transition: none !important;
+  }
+
+  .retail-brand-card {
+    transition: none !important;
+    transform: none !important;
   }
 }
 
