@@ -114,7 +114,7 @@ export default function Home() {
             <div className="min-w-0 pt-0 lg:pt-[25px] 2xl:pt-[17px] motion-safe:animate-enter-up motion-reduce:animate-none [animation-delay:240ms]">
               <Image
                 src="/retail-hero.png"
-                alt="MeAnTu and FQS retail storefronts, fashion displays, shopping bags and retail business services"
+                alt="MeAniTu and FOS retail storefronts, fashion displays, shopping bags and retail business services"
                 width={1672}
                 height={941}
                 priority

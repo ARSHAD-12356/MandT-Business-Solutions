@@ -112,7 +112,7 @@ export default function FranchiseCTA() {
           <ScrollReveal delay={170} threeDimensional className="min-w-0">
             <Image
               src="/franchise-storefront.webp"
-              alt="MeAniTu and FQS fashion storefronts with clothing displays, mannequins, plants and warm retail lighting"
+              alt="MeAniTu and FOS fashion storefronts with clothing displays, mannequins, plants and warm retail lighting"
               width={1070}
               height={607}
               sizes="(min-width: 1280px) 48vw, (min-width: 640px) calc(100vw - 80px), calc(100vw - 64px)"
